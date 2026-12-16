@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Quetta Millat Cafe (Chai Paratha Cafe) — Liberty Market, Gulberg III, Lahore</title>
+<meta name="description" content="Quetta Millat Cafe, the Chai Paratha Cafe in Liberty Market, Gulberg III, Lahore. Quetta chai and fresh parathas, open 24 hours. Call 0304 8005370.">
+<meta name="theme-color" content="#e0245e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Bungee+Shade&family=Rubik:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pink:#e0245e; --yellow:#ffd23f; --teal:#00a6a6; --blue:#1d3fbb; --green:#2fa84f; --orange:#ff7a1a;
+    --paper:#fff8e7; --ink:#1b1430; --muted:#5f5872; --line:rgba(27,20,48,.14);
+    --max:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{font-family:"Rubik",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit} button{font:inherit;cursor:pointer} svg{display:block}
+  .wrap{width:min(100% - 2.5rem, var(--max));margin-inline:auto}
+  .bg{font-family:"Bungee",system-ui,sans-serif;font-weight:400;line-height:1.02;letter-spacing:.01em}
+  .urdu{font-family:"Noto Nastaliq Urdu",serif;line-height:2.1}
+  /* truck-art borders */
+  .zig{height:18px;background:
+    linear-gradient(135deg, var(--pink) 25%, transparent 25%) -9px 0/18px 18px,
+    linear-gradient(225deg, var(--pink) 25%, transparent 25%) -9px 0/18px 18px,
+    linear-gradient(315deg, var(--yellow) 25%, transparent 25%) 0 0/18px 18px,
+    linear-gradient(45deg, var(--yellow) 25%, var(--teal) 25%) 0 0/18px 18px}
+  .dots{height:14px;background:radial-gradient(circle, var(--yellow) 3.5px, transparent 4px) 0 0/22px 14px, var(--blue)}
+  .flowers{background-image:radial-gradient(circle at 50% 50%, var(--yellow) 0 5px, transparent 6px),radial-gradient(circle at 50% 50%, var(--pink) 0 11px, transparent 12px);background-size:44px 44px;background-position:0 0, 0 0}
+  .badge{display:inline-block;font-family:"Bungee",sans-serif;font-size:.78rem;letter-spacing:.06em;background:var(--blue);color:var(--yellow);padding:.4rem .8rem;border-radius:8px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.95rem 1.4rem;border-radius:12px;font-weight:700;text-decoration:none;border:2.5px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .12s, box-shadow .12s}
+  .btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+  .btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+  .btn-pink{background:var(--pink);color:#fff}
+  .btn-yellow{background:var(--yellow);color:var(--ink)}
+  .btn-white{background:#fff;color:var(--ink)}
+
+  header.site{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:3px solid var(--ink)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:1rem}
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+  .brand svg{width:48px;height:48px}
+  .brand b{font-family:"Bungee",sans-serif;font-weight:400;font-size:1.2rem;line-height:1;display:block;color:var(--pink)}
+  .brand small{display:block;font-weight:700;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+  .links{display:flex;gap:.3rem;list-style:none}
+  .links a{display:block;padding:.5rem .85rem;border-radius:10px;text-decoration:none;font-weight:700;border:2px solid transparent}
+  .links a:hover{border-color:var(--ink);background:var(--yellow)}
+  .h247{font-family:"Bungee",sans-serif;font-size:.8rem;background:var(--green);color:#fff;border:2px solid var(--ink);border-radius:999px;padding:.35rem .8rem;white-space:nowrap}
+  .nav-r{display:flex;align-items:center;gap:.6rem}
+  .burger{display:none;width:46px;height:46px;border-radius:12px;border:2.5px solid var(--ink);background:var(--yellow);box-shadow:3px 3px 0 var(--ink)}
+  .burger span{display:block;width:18px;height:3px;background:var(--ink);margin:3.5px auto;transition:transform .25s,opacity .2s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+
+  .hero{background:var(--pink);color:#fff;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;opacity:.16}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding:4rem 0 4.5rem;position:relative}
+  .hero h1{font-family:"Bungee Shade",cursive;font-weight:400;font-size:clamp(2.8rem, 7.2vw, 5.6rem);line-height:1;color:var(--yellow);margin:1rem 0 .3rem}
+  .hero .urdu{font-size:1.6rem;color:#fff;direction:rtl;text-align:left}
+  .hero p.lead{font-size:1.15rem;max-width:42ch;margin:.4rem 0 2rem;color:#ffe3ee}
+  .ctas{display:flex;gap:.9rem;flex-wrap:wrap}
+  .hero-chips{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:2rem}
+  .hero-chips span{background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:.35rem .85rem;font-weight:700;font-size:.88rem;box-shadow:3px 3px 0 var(--ink)}
+  .cup-frame{position:relative;justify-self:center;width:100%;max-width:420px;aspect-ratio:1;border-radius:50%;background:var(--yellow);border:4px solid var(--ink);box-shadow:10px 10px 0 var(--ink);display:grid;place-items:center;overflow:hidden}
+  .cup-frame::before{content:"";position:absolute;inset:14px;border-radius:50%;border:6px dotted var(--pink)}
+  .cup-frame svg{width:78%;height:78%;position:relative}
+  .stm path{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round;opacity:.5;animation:stm 2.8s ease-in-out infinite}
+  .stm path:nth-child(2){animation-delay:.9s}.stm path:nth-child(3){animation-delay:1.8s}
+  @keyframes stm{0%{opacity:0;transform:translateY(14px)}40%{opacity:.6}100%{opacity:0;transform:translateY(-24px)}}
+  .pour{animation:pour 2.4s ease-in-out infinite alternate;transform-origin:50% 100%}
+  @keyframes pour{to{transform:scaleY(1.06)}}
+
+  .marquee{background:var(--ink);color:var(--yellow);overflow:hidden;border-block:3px solid var(--ink)}
+  .marquee div{display:inline-flex;white-space:nowrap;animation:mq 26s linear infinite;padding:.8rem 0}
+  .marquee span{font-family:"Bungee",sans-serif;font-size:1.1rem;padding:0 1.4rem}
+  .marquee span:nth-child(3n+2){color:var(--pink)} .marquee span:nth-child(3n){color:var(--teal)}
+  @keyframes mq{to{transform:translateX(-50%)}}
+
+  section{padding:5.5rem 0}
+  .head{text-align:center;max-width:660px;margin:0 auto 3rem}
+  .head h2{font-size:clamp(2rem, 5vw, 3.4rem);margin:.9rem 0 .6rem}
+  .head h2 span{color:var(--pink)}
+  .head p{color:var(--muted)}
+
+  .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .card{background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:7px 7px 0 var(--ink);overflow:hidden;display:flex;flex-direction:column;transition:transform .15s, box-shadow .15s}
+  .card:hover{transform:translate(-3px,-3px);box-shadow:10px 10px 0 var(--ink)}
+  .card .top{height:92px;display:grid;place-items:center;border-bottom:3px solid var(--ink);font-size:2.6rem}
+  .card:nth-child(6n+1) .top{background:var(--yellow)}
+  .card:nth-child(6n+2) .top{background:var(--teal)}
+  .card:nth-child(6n+3) .top{background:var(--orange)}
+  .card:nth-child(6n+4) .top{background:var(--green)}
+  .card:nth-child(6n+5) .top{background:#8fd3ff}
+  .card:nth-child(6n) .top{background:var(--pink)}
+  .card .body{padding:1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+  .card h3{font-family:"Bungee",sans-serif;font-weight:400;font-size:1.15rem;line-height:1.15}
+  .card p{color:var(--muted);font-size:.94rem;flex:1}
+  .card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:.6rem}
+  .card .pr{font-weight:700;font-size:.85rem;color:var(--muted)}
+  .add{border:2.5px solid var(--ink);background:var(--yellow);border-radius:10px;padding:.45rem .8rem;font-weight:700;box-shadow:3px 3px 0 var(--ink)}
+  .add.on{background:var(--green);color:#fff}
+  .menu-note{text-align:center;margin-top:2rem;color:var(--muted);font-size:.9rem}
+
+  .tray-sec{background:var(--teal)}
+  .tray{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:start}
+  .panel{background:#fff;border:3px solid var(--ink);border-radius:22px;box-shadow:9px 9px 0 var(--ink);padding:2rem}
+  .panel h3{font-family:"Bungee",sans-serif;font-weight:400;font-size:1.5rem;margin-bottom:1rem}
+  .list{list-style:none;display:grid;gap:.6rem;min-height:120px}
+  .list li{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.75rem .9rem;border:2px dashed var(--line);border-radius:12px}
+  .qty{display:inline-flex;align-items:center;border:2px solid var(--ink);border-radius:10px;overflow:hidden}
+  .qty button{width:34px;height:34px;border:0;background:var(--yellow);font-weight:800}
+  .qty output{min-width:30px;text-align:center;font-weight:800}
+  .empty{color:var(--muted);text-align:center;padding:2rem 0}
+  .field{width:100%;font:inherit;border:2.5px solid var(--ink);border-radius:12px;padding:.8rem .95rem;background:var(--paper)}
+  .field:focus{outline:3px solid var(--yellow)}
+  .fine{font-size:.82rem;color:var(--muted)}
+
+  .vibe{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+  .vibe > div{border:3px solid var(--ink);border-radius:18px;padding:1.5rem;background:#fff;box-shadow:6px 6px 0 var(--ink)}
+  .vibe .em{font-size:2.1rem}
+  .vibe h3{font-family:"Bungee",sans-serif;font-weight:400;font-size:1.05rem;margin:.5rem 0 .3rem}
+  .vibe p{color:var(--muted);font-size:.94rem}
+
+  .visit{display:grid;grid-template-columns:1fr 1.1fr;gap:1.4rem}
+  .vcard{background:var(--yellow);border:3px solid var(--ink);border-radius:22px;box-shadow:9px 9px 0 var(--ink);padding:2.2rem;display:flex;flex-direction:column;gap:1.1rem}
+  .vcard h2{font-size:2.1rem}
+  .vrow{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:.85rem 1rem}
+  .vrow small{display:block;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.7rem;color:var(--pink)}
+  .map{border:3px solid var(--ink);border-radius:22px;box-shadow:9px 9px 0 var(--ink);overflow:hidden;min-height:420px;background:#fff}
+  .map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+
+  .cta{background:var(--blue);color:#fff;border:3px solid var(--ink);border-radius:26px;box-shadow:10px 10px 0 var(--ink);padding:3rem;display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center}
+  .cta h2{font-size:clamp(2rem, 4.6vw, 3.2rem);color:var(--yellow)}
+  .cta p{margin:.7rem 0 1.5rem;opacity:.9}
+  .clist{display:grid;gap:.8rem}
+  .clist a{display:flex;align-items:center;gap:1rem;background:#fff;color:var(--ink);border:2.5px solid var(--ink);border-radius:14px;padding:.9rem 1rem;text-decoration:none;box-shadow:4px 4px 0 var(--ink);transition:transform .12s}
+  .clist a:hover{transform:translate(-2px,-2px)}
+  .clist .em{font-size:1.4rem}
+  .clist small{display:block;color:var(--muted)}
+
+  footer{background:var(--ink);color:#d9d3ea;padding:3rem 0 7rem}
+  .foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+  footer h4{font-family:"Bungee",sans-serif;font-weight:400;color:var(--yellow);font-size:.95rem;margin-bottom:.8rem}
+  footer ul{list-style:none;display:grid;gap:.45rem}
+  footer a{text-decoration:none} footer a:hover{color:var(--yellow)}
+  .foot-b{margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.15);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.85rem}
+
+  .mbar{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom));z-index:60;display:none;gap:.5rem;padding:.45rem;border-radius:16px;background:var(--ink);border:3px solid var(--ink)}
+  .mbar a{flex:1;text-align:center;padding:.8rem;border-radius:10px;font-weight:700;text-decoration:none;color:#fff;background:rgba(255,255,255,.1)}
+  .mbar .m1{background:var(--pink)}
+  .mbar .cnt{background:var(--yellow);color:var(--ink);border-radius:999px;padding:0 .45rem;margin-left:.3rem;font-size:.8rem}
+
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s, transform .6s}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+  @media (max-width:1000px){.vibe{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}.menu-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:860px){
+    .burger{display:block}
+    .h247{display:none}
+    .links{position:absolute;top:100%;left:.75rem;right:.75rem;flex-direction:column;background:#fff;border:3px solid var(--ink);border-radius:16px;box-shadow:6px 6px 0 var(--ink);padding:.5rem;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility 0s linear .25s}
+    .links.open{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+    .links a{padding:.85rem 1rem}
+    .hero .wrap,.tray,.visit,.cta{grid-template-columns:1fr}
+    .hero .wrap{padding:2.4rem 0 3.6rem}
+    .cup-frame{max-width:300px;order:-1}
+    .mbar{display:flex}
+    section{padding:4.2rem 0}
+  }
+  @media (max-width:560px){
+    .menu-grid,.vibe,.foot{grid-template-columns:1fr}
+    .panel,.vcard,.cta{padding:1.5rem}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="Main">
+    <a href="#top" class="brand" aria-label="Quetta Millat Cafe home">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#ffd23f" stroke="#1b1430" stroke-width="2.5"/><path d="M13 20h18v8a9 9 0 0 1-18 0z" fill="#fff" stroke="#1b1430" stroke-width="2.5"/><path d="M31 22h3a3 3 0 0 1 0 6h-3" fill="none" stroke="#1b1430" stroke-width="2.5"/><rect x="15" y="22" width="14" height="5" fill="#c9873f"/><path d="M18 16q-2-3 0-5M22 16q-2-3 0-5M26 16q-2-3 0-5" stroke="#e0245e" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+      <span><b>Quetta Millat</b><small>Chai Paratha Cafe</small></span>
+    </a>
+    <ul class="links" id="links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#tray">My order</a></li>
+      <li><a href="#vibe">Why us</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-r"><span class="h247">Open 24/7</span><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button></div>
+  </nav>
+</header>
+<div class="zig" aria-hidden="true"></div>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <div class="wrap">
+      <div>
+        <span class="badge">Liberty Market · Gulberg III</span>
+        <h1>Chai. Paratha.<br>Anytime.</h1>
+        <p class="urdu" lang="ur">کوئٹہ ملت کیفے</p>
+        <p class="lead">Strong Quetta chai and fresh, hot parathas, 24 hours a day. A proper dhaba stop for breakfast, a late-night chai or anything in between.</p>
+        <div class="ctas">
+          <a href="#menu" class="btn btn-yellow">See the menu →</a>
+          <a href="tel:+923048005370" class="btn btn-white">📞 0304 8005370</a>
+        </div>
+        <div class="hero-chips"><span>☕ Quetta chai</span><span>🫓 Fresh parathas</span><span>🕐 24 hours</span><span>🏍️ Bike parking</span></div>
+      </div>
+      <div class="cup-frame" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <g class="stm"><path d="M80 60 Q72 44 80 30 Q88 16 80 4"/><path d="M100 56 Q92 40 100 26 Q108 12 100 0"/><path d="M120 60 Q112 44 120 30 Q128 16 120 4"/></g>
+          <ellipse cx="100" cy="182" rx="70" ry="10" fill="rgba(27,20,48,.2)"/>
+          <path d="M38 172 h124 l-6 10 h-112z" fill="#00a6a6" stroke="#1b1430" stroke-width="3"/>
+          <path d="M52 70 h96 l-10 96 a10 10 0 0 1 -10 8 h-56 a10 10 0 0 1 -10 -8z" fill="#fff" stroke="#1b1430" stroke-width="4"/>
+          <path class="pour" d="M56 82 h88 l-2 18 h-84z" fill="#c9873f"/>
+          <path d="M58 100 h84 l-8 62 a8 8 0 0 1 -8 6 h-52 a8 8 0 0 1 -8 -6z" fill="#fff"/>
+          <path d="M148 90 h10 a16 16 0 0 1 0 32 h-14" fill="none" stroke="#1b1430" stroke-width="5"/>
+          <g fill="#e0245e"><circle cx="78" cy="128" r="6"/><circle cx="100" cy="140" r="6"/><circle cx="122" cy="128" r="6"/></g>
+          <g fill="#ffd23f"><circle cx="78" cy="128" r="2.5"/><circle cx="100" cy="140" r="2.5"/><circle cx="122" cy="128" r="2.5"/></g>
+          <path d="M66 112 Q100 120 134 112" stroke="#2fa84f" stroke-width="4" fill="none"/>
+          <path d="M70 154 Q100 160 130 154" stroke="#1d3fbb" stroke-width="4" fill="none"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+  <div class="marquee" aria-hidden="true"><div>
+    <span>Doodh patti</span><span>Pizza paratha</span><span>Chicken cheese paratha</span><span>Aloo cheese paratha</span><span>Anda paratha</span><span>Open 24 hours</span>
+    <span>Doodh patti</span><span>Pizza paratha</span><span>Chicken cheese paratha</span><span>Aloo cheese paratha</span><span>Anda paratha</span><span>Open 24 hours</span>
+  </div></div>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="badge">Menu</span>
+        <h2 class="bg">Paratha <span>&amp;</span> chai</h2>
+        <p>Tap <b>Add</b> to put items in your order, then send it on WhatsApp. Prices are shown at the counter.</p>
+      </div>
+      <div class="menu-grid" id="grid"></div>
+      <p class="menu-note">Prices change with the market. Ask at the counter or on WhatsApp. Also on foodpanda.</p>
+    </div>
+  </section>
+  <div class="dots" aria-hidden="true"></div>
+
+  <section class="tray-sec" id="tray">
+    <div class="wrap">
+      <div class="head reveal" style="color:#fff">
+        <span class="badge">My order</span>
+        <h2 class="bg" style="color:#fff">Your <span style="color:var(--yellow)">tray</span></h2>
+        <p style="color:#e3fbfb">Check your order, add your name and send it to the cafe on WhatsApp.</p>
+      </div>
+      <div class="tray reveal">
+        <div class="panel">
+          <h3>On your tray</h3>
+          <ul class="list" id="list"></ul>
+        </div>
+        <div class="panel" style="display:grid;gap:.8rem">
+          <h3>Send it</h3>
+          <input class="field" id="nm" placeholder="Your name" autocomplete="name">
+          <input class="field" id="ph" type="tel" placeholder="Phone" autocomplete="tel">
+          <input class="field" id="note" placeholder="Pickup time or delivery address">
+          <a class="btn btn-pink" id="wa" href="#" target="_blank" rel="noopener">Send on WhatsApp →</a>
+          <a class="btn btn-white" href="tel:+923048005370">Or call 0304 8005370</a>
+          <p class="fine">The cafe confirms the price and time on WhatsApp. Nothing is stored on this site.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="zig" aria-hidden="true"></div>
+
+  <section id="vibe">
+    <div class="wrap">
+      <div class="head reveal"><span class="badge">Why us</span><h2 class="bg">A real <span>dhaba</span> stop</h2></div>
+      <div class="vibe">
+        <div class="reveal"><div class="em">🕐</div><h3>24 hours</h3><p>Breakfast at 7, chai at midnight, paratha at 3 AM. Always open.</p></div>
+        <div class="reveal"><div class="em">📍</div><h3>Liberty Market</h3><p>Right by MM Alam Road and Liberty, easy to reach from anywhere in Gulberg.</p></div>
+        <div class="reveal"><div class="em">🏍️</div><h3>Bike parking</h3><p>Secure parking for bikes, so riders can stop for a quick chai.</p></div>
+        <div class="reveal"><div class="em">💸</div><h3>Easy on the wallet</h3><p>Fresh paratha and chai without breaking the bank.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:0">
+    <div class="wrap visit">
+      <div class="vcard reveal">
+        <span class="badge" style="width:fit-content">Visit</span>
+        <h2 class="bg">Liberty Market</h2>
+        <div class="vrow"><small>Address</small>Ground floor, Liberty Market, Gulberg III, Lahore</div>
+        <div class="vrow"><small>Hours</small>Open 24 hours, every day</div>
+        <div class="vrow"><small>Phone</small><a href="tel:+923048005370" style="text-decoration:none;font-weight:700">0304 8005370</a></div>
+        <a class="btn btn-pink" style="width:fit-content" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Quetta+Millat+Cafe+%28+Chai+paratha+Cafe+%29/data=!4m7!3m6!1s0x391905af12c657a5:0x711bc88918534a10!8m2!3d31.5103429!4d74.3432004!16s%2Fg%2F11p4csqfgh!19sChIJpVfGEq8FGTkREEpTGInIG3E">Get directions →</a>
+      </div>
+      <div class="map reveal"><iframe title="Map showing Quetta Millat Cafe, Liberty Market, Lahore" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=31.5103429,74.3432004&z=17&output=embed"></iframe></div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <h2 class="bg">Chai ka time?<br>Hamesha.</h2>
+          <p>Call or WhatsApp for takeaway and orders, any hour of the day or night.</p>
+          <a href="tel:+923048005370" class="btn btn-yellow">📞 Call now</a>
+        </div>
+        <div class="clist">
+          <a href="tel:+923048005370"><span class="em">📞</span><div><b>Call</b><small>0304 8005370</small></div></a>
+          <a href="https://wa.me/923048005370" target="_blank" rel="noopener"><span class="em">💬</span><div><b>WhatsApp</b><small>Send your order</small></div></a>
+          <a href="#visit"><span class="em">📍</span><div><b>Visit</b><small>Liberty Market, Gulberg III</small></div></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="zig" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><span class="bg" style="color:var(--pink);font-size:1.3rem">Quetta Millat</span><p style="margin-top:.6rem;max-width:30ch">The Chai Paratha Cafe, Liberty Market, Gulberg III, Lahore. Open 24 hours.</p></div>
+      <div><h4>Explore</h4><ul><li><a href="#menu">Menu</a></li><li><a href="#tray">My order</a></li><li><a href="#visit">Visit</a></li></ul></div>
+      <div><h4>Hours</h4><ul><li>Open 24 hours</li><li>7 days a week</li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+923048005370">0304 8005370</a></li><li><a href="https://wa.me/923048005370" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+    </div>
+    <div class="foot-b"><span>© <span id="year"></span> Quetta Millat Cafe. All rights reserved.</span><span>Chai is always on ☕</span></div>
+  </div>
+</footer>
+
+<div class="mbar"><a class="m1" href="tel:+923048005370">📞 Call</a><a href="#menu">Menu</a><a href="#tray">Order<span class="cnt" id="mcnt">0</span></a></div>
+
+<script>
+  const MENU=[
+    {id:'chai',e:'☕',n:'Doodh Patti Chai',d:'Strong, milky Quetta-style chai, brewed fresh.'},
+    {id:'plain',e:'🫓',n:'Plain Paratha',d:'Crisp, flaky paratha straight off the tawa.'},
+    {id:'anda',e:'🍳',n:'Anda Paratha',d:'Paratha with a fried egg or omelette.'},
+    {id:'pizza',e:'🍕',n:'Pizza Paratha',d:'A house favourite: egg cooked onto the paratha, pizza style.'},
+    {id:'chicken',e:'🍗',n:'Chicken Paratha',d:'Paratha stuffed with spiced chicken.'},
+    {id:'chcheese',e:'🧀',n:'Chicken Cheese Paratha',d:'Spiced chicken and melted cheese inside a crisp paratha.'},
+    {id:'aloocheese',e:'🥔',n:'Aloo Cheese Paratha',d:'Spiced potato and cheese, folded and crisped.'}
+  ];
+  let tray={};
+  const grid=document.getElementById('grid');
+  grid.innerHTML=MENU.map(m=>`<article class="card reveal"><div class="top" aria-hidden="true">${m.e}</div><div class="body"><h3>${m.n}</h3><p>${m.d}</p><div class="foot"><span class="pr">Price at counter</span><button class="add" type="button" data-id="${m.id}">+ Add</button></div></div></article>`).join('');
+  grid.addEventListener('click',e=>{const b=e.target.closest('.add');if(!b)return;change(b.dataset.id,1);});
+  function change(id,d){tray[id]=Math.max(0,(tray[id]||0)+d);if(!tray[id])delete tray[id];render();}
+  function render(){
+    const ids=Object.keys(tray),count=ids.reduce((s,i)=>s+tray[i],0);
+    document.getElementById('mcnt').textContent=count;
+    grid.querySelectorAll('.add').forEach(b=>{const q=tray[b.dataset.id];b.classList.toggle('on',!!q);b.textContent=q?`✓ ${q} added`:'+ Add';});
+    const list=document.getElementById('list');
+    list.innerHTML=ids.length?ids.map(i=>{const m=MENU.find(x=>x.id===i);return `<li><span>${m.e} ${m.n}</span><span class="qty" data-id="${i}"><button type="button" data-d="-1" aria-label="One less">−</button><output>${tray[i]}</output><button type="button" data-d="1" aria-label="One more">+</button></span></li>`;}).join(''):'<li class="empty" style="border:0">Your tray is empty. Add some chai and paratha from the menu.</li>';
+    const v=id=>document.getElementById(id).value.trim()||'-';
+    const msg=['Assalam o Alaikum! Order from the website:',...ids.map(i=>`• ${tray[i]} × ${MENU.find(x=>x.id===i).n}`),'',`Name: ${v('nm')}`,`Phone: ${v('ph')}`,`Pickup / address: ${v('note')}`,'','Please confirm the total and time.'].join('\n');
+    document.getElementById('wa').href=`https://wa.me/923048005370?text=${encodeURIComponent(msg)}`;
+  }
+  document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('button[data-d]');if(!b)return;change(b.closest('.qty').dataset.id,+b.dataset.d);});
+  ['nm','ph','note'].forEach(i=>document.getElementById(i).addEventListener('input',render));
+  render();
+  document.getElementById('year').textContent=new Date().getFullYear();
+
+  const burger=document.getElementById('burger'),links=document.getElementById('links');
+  burger.addEventListener('click',()=>{const o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Close menu':'Open menu');});
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');burger.setAttribute('aria-expanded','false');}));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
